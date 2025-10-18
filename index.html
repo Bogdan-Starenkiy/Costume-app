@@ -1,0 +1,61 @@
+<!DOCTYPE html>
+<html lang="uk">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Лічильник кліків</title>
+    <style>
+        body {
+            font-family: Arial, sans-serif;
+            text-align: center;
+            background-color: #f0f8ff;
+            margin-top: 100px;
+        }
+
+        h1 {
+            color: #2c3e50;
+            font-size: 48px;
+        }
+
+        p {
+            font-size: 24px;
+            color: #34495e;
+        }
+
+        button {
+            font-size: 24px;
+            background-color: #3498db;
+            color: white;
+            border: none;
+            padding: 15px 40px;
+            border-radius: 10px;
+            cursor: pointer;
+            transition: 0.2s;
+        }
+
+        button:hover {
+            background-color: #2980b9;
+        }
+    </style>
+</head>
+<body>
+    <h1>З кожним кліком вмирає одна нервова клітина студента перед курсовою!</h1>
+    <p>Кількість вмерших нервових клітин: <span id="count">0</span></p>
+    <button id="clickButton">Бе-Ме і піздец</button>
+
+    <script>
+        // Знаходимо елементи на сторінці
+        const button = document.getElementById('clickButton');
+        const counter = document.getElementById('count');
+
+        // Початкове значення
+        let count = 0;
+
+        // Коли натискаємо кнопку
+        button.addEventListener('click', () => {
+            count++; // збільшуємо лічильник
+            counter.textContent = count; // оновлюємо відображення
+        });
+    </script>
+</body>
+</html>
